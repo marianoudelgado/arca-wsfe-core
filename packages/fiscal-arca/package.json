@@ -1,0 +1,57 @@
+{
+  "name": "@marianoudelgado/fiscal-arca",
+  "version": "0.1.0",
+  "description": "Pure ARCA/AFIP (WSFE) electronic invoicing core: SOAP builders/parsers, human-readable error mapping, retry/correction logic, voucher dates and fiscal QR. No I/O of its own, no database.",
+  "license": "MIT",
+  "author": {
+    "name": "Mariano U. Delgado",
+    "url": "https://github.com/marianoudelgado"
+  },
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "default": "./dist/index.js"
+    }
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/marianoudelgado/arca-wsfe-core.git",
+    "directory": "packages/fiscal-arca"
+  },
+  "homepage": "https://github.com/marianoudelgado/arca-wsfe-core#readme",
+  "bugs": {
+    "url": "https://github.com/marianoudelgado/arca-wsfe-core/issues"
+  },
+  "keywords": [
+    "arca",
+    "afip",
+    "wsfe",
+    "factura-electronica",
+    "argentina",
+    "invoicing",
+    "soap"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "sideEffects": false,
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "test": "vitest run",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "prepublishOnly": "npm run build"
+  },
+  "devDependencies": {
+    "@types/node": "^22.20.7",
+    "typescript": "^5.7.0",
+    "vitest": "^4.1.12"
+  }
+}

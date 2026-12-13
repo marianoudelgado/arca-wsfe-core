@@ -1,0 +1,56 @@
+{
+  "name": "@marianoudelgado/mercadopago-core",
+  "version": "0.1.0",
+  "description": "Pure Mercado Pago core: webhook signature verification, Access Token validation and payment-vs-declared-sale reconciliation (fake-transfer fraud check). No database.",
+  "license": "MIT",
+  "author": {
+    "name": "Mariano U. Delgado",
+    "url": "https://github.com/marianoudelgado"
+  },
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "default": "./dist/index.js"
+    }
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/marianoudelgado/arca-wsfe-core.git",
+    "directory": "packages/mercadopago-core"
+  },
+  "homepage": "https://github.com/marianoudelgado/arca-wsfe-core#readme",
+  "bugs": {
+    "url": "https://github.com/marianoudelgado/arca-wsfe-core/issues"
+  },
+  "keywords": [
+    "mercadopago",
+    "mercado-pago",
+    "webhook",
+    "argentina",
+    "reconciliation",
+    "fraud"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "sideEffects": false,
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "test": "vitest run",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "prepublishOnly": "npm run build"
+  },
+  "devDependencies": {
+    "@types/node": "^22.20.7",
+    "typescript": "^5.7.0",
+    "vitest": "^4.1.12"
+  }
+}
